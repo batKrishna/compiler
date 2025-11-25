@@ -1,0 +1,3 @@
+hello there 
+i am currently studying computer science 
+hello world was my first program 

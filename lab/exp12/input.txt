@@ -1,0 +1,8 @@
+t1 = a + b
+t2 = t1 * c
+if t2 > d goto L1
+a = t2
+goto L2
+L1:
+a = b
+L2:
